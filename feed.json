@@ -1,9 +1,61 @@
-{"updated":"2026-12-23","items":[
-{"cat":"Maine","title":"Maine Celtics win the G League Winter Showcase","text":"Portland’s own pro team took the title on Tuesday. Boston had already won this season’s NBA Cup.","source":"NBA.com","url":"https://www.nba.com/news/starting-5-december-23-2026","date":"2026-12-23"},
-{"cat":"NBA","title":"Las Vegas gets an NBA team","text":"Team owners voted yes on Tuesday. The new club is due to start playing in 2029–30.","source":"NBA.com","url":"https://www.nba.com/news/starting-5-december-23-2026","date":"2026-12-23"},
-{"cat":"NBA","title":"Christmas Day games are loaded with stars","text":"Wembanyama, Dončić, Antetokounmpo, Tatum, Curry and LeBron are all on Friday’s schedule. Pick one player at your position to study.","source":"Associated Press","url":"https://www.washingtontimes.com/news/2026/dec/23/stars-title-contenders-fill-nbas-christmas-slate-games-year/","date":"2026-12-23"},
-{"cat":"College","title":"16 made free throws in one game","text":"Florida’s Vivian Iwuchukwu went 16 of 19 at the line, a program record. She credits summer work with her brother.","source":"SEC Sports","url":"https://www.secsports.com/sport/basketball-w","date":"2026-12-22"},
-{"cat":"Maine","title":"UMaine men fall to Merrimack, 72–56","text":"The Black Bears led by three at halftime in Orono on Monday before Merrimack pulled away.","source":"ESPN","url":"https://africa.espn.com/mens-college-basketball/game/_/gameId/401923310/merrimack-maine","date":"2026-12-21"},
-{"cat":"Maine","title":"UNE women open at home with a win","text":"Biddeford’s Division III team hit six threes in the first quarter and beat Lasell, 86–64.","source":"Lasell Athletics","url":"https://laserpride.lasell.edu/sports/wbkb/2026-27/releases/20261111y2idmb","date":"2026-11-11"},
-{"cat":"Gear","title":"Nike has a new $100 basketball shoe","text":"The S.T. Chase low costs about half as much as many signature shoes. Fit and grip matter more than the name on it.","source":"House of Heat","url":"https://houseofheat.co/sneaker-releases-this-week-december-7-12-2026","date":"2026-12-07"}
-]}
+{
+ "updated": "2026-12-23",
+ "items": [
+  {
+   "cat": "NBA",
+   "title": "Las Vegas gets an NBA team",
+   "text": "Team owners voted yes on Tuesday. The new club is due to start playing in 2029–30.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/news/starting-5-december-23-2026",
+   "date": "2026-12-23"
+  },
+  {
+   "cat": "NBA",
+   "title": "Christmas Day games are loaded with stars",
+   "text": "Wembanyama, Dončić, Antetokounmpo, Tatum, Curry and LeBron are all on Friday’s schedule. Pick one player at your position to study.",
+   "source": "Associated Press",
+   "url": "https://www.washingtontimes.com/news/2026/dec/23/stars-title-contenders-fill-nbas-christmas-slate-games-year/",
+   "date": "2026-12-23"
+  },
+  {
+   "cat": "College",
+   "title": "16 made free throws in one game",
+   "text": "Florida’s Vivian Iwuchukwu went 16 of 19 at the line, a program record. She credits summer work with her brother.",
+   "source": "SEC Sports",
+   "url": "https://www.secsports.com/sport/basketball-w",
+   "date": "2026-12-22"
+  },
+  {
+   "cat": "Maine",
+   "title": "UMaine men fall to Merrimack, 72–56",
+   "text": "The Black Bears led by three at halftime in Orono on Monday before Merrimack pulled away.",
+   "source": "ESPN",
+   "url": "https://africa.espn.com/mens-college-basketball/game/_/gameId/401923310/merrimack-maine",
+   "date": "2026-12-21"
+  },
+  {
+   "cat": "Maine",
+   "title": "UNE women open at home with a win",
+   "text": "Biddeford’s Division III team hit six threes in the first quarter and beat Lasell, 86–64.",
+   "source": "Lasell Athletics",
+   "url": "https://laserpride.lasell.edu/sports/wbkb/2026-27/releases/20261111y2idmb",
+   "date": "2026-11-11"
+  },
+  {
+   "cat": "Gear",
+   "title": "Nike has a new $100 basketball shoe",
+   "text": "The S.T. Chase low costs about half as much as many signature shoes. Fit and grip matter more than the name on it.",
+   "source": "House of Heat",
+   "url": "https://houseofheat.co/sneaker-releases-this-week-december-7-12-2026",
+   "date": "2026-12-07"
+  },
+  {
+   "cat": "Maine",
+   "title": "Maine Celtics win the G League Winter Showcase",
+   "text": "Portland’s own pro team took the title on Tuesday. Boston had already won this season’s NBA Cup.",
+   "source": "NBA.com",
+   "url": "https://www.nba.com/news/starting-5-december-23-2026",
+   "date": "2026-12-23"
+  }
+ ]
+}
