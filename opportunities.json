@@ -2,72 +2,6 @@
  "updated": "2026-12-23",
  "items": [
   {
-   "id": "ctelite27",
-   "title": "Connecticut Elite spring evaluations",
-   "states": [
-    "CT"
-   ],
-   "place": "Trumbull, Newington and Newtown, CT",
-   "when": "Starts January 9, 2027",
-   "starts": "2027-01-09",
-   "ends": "2027-02-28",
-   "deadline": null,
-   "who": "Boys and girls, grades K–12",
-   "cost": "Ask the club",
-   "what": "Tryouts for one of Connecticut’s largest travel programs.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://www.ctelitebasketball.com/",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "noexcuse27b",
-   "title": "No Excuse AAU boys’ tryouts",
-   "states": [
-    "MA"
-   ],
-   "place": "Bancroft Gym, Worcester, MA",
-   "when": "January 9 and 10, 2027, 3:00–4:15 PM",
-   "starts": "2027-01-09",
-   "ends": "2027-01-10",
-   "deadline": null,
-   "who": "Boys, grades 7–11",
-   "cost": "Not listed",
-   "what": "Spring travel team tryouts in central Massachusetts.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://noexcuseproduce.com/aau/",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "nextplay27b",
-   "title": "Next Play 8th grade boys’ tryouts",
-   "states": [
-    "PA"
-   ],
-   "place": "Vare Fieldhouse, Philadelphia area, PA",
-   "when": "January 10, 1–2 PM, and January 13, 8–9 PM",
-   "starts": "2027-01-10",
-   "ends": "2027-01-13",
-   "deadline": null,
-   "who": "Boys, 8th grade",
-   "cost": "Not listed",
-   "what": "Spring AAU tryouts with a session just for 8th graders.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://www.nextplaybasketball.com/springaau",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
    "id": "joust27",
    "title": "Noble Joust Classic",
    "states": [
@@ -87,7 +21,10 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "jrhoophall27",
@@ -109,117 +46,10 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "nextplay27g",
-   "title": "Next Play 7th and 8th grade girls’ tryouts",
-   "states": [
-    "PA"
-   ],
-   "place": "La Salle College High School, Philadelphia area, PA",
-   "when": "January 17 and 24, 2027, 10–11 AM",
-   "starts": "2027-01-17",
-   "ends": "2027-01-24",
-   "deadline": null,
-   "who": "Girls, grades 7–8",
-   "cost": "Not listed",
-   "what": "Spring AAU tryouts for middle school girls.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://www.nextplaybasketball.com/springaau",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "bsapgh27",
-   "title": "Basketball Stars of America spring tryouts",
-   "states": [
-    "PA"
-   ],
-   "place": "Wexford, Gibsonia, Bethel Park, Canonsburg and Monroeville, PA (Pittsburgh area)",
-   "when": "January 17 to February 25, 2027. Days and times depend on the town",
-   "starts": "2027-01-17",
-   "ends": "2027-02-25",
-   "deadline": null,
-   "who": "Boys and girls, grades 1–12",
-   "cost": "$50, or $40 if you register by January 5",
-   "what": "Spring AAU tryouts at five gyms. One fee covers every session you want to attend, and you need at least one.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://basketballstarsofamerica.com/aau-tryouts-house-programs",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "lions27",
-   "title": "Central Mass Lions tryouts",
-   "states": [
-    "MA"
-   ],
-   "place": "Central Massachusetts",
-   "when": "January 18, 2027",
-   "starts": "2027-01-18",
-   "ends": "2027-01-18",
-   "deadline": null,
-   "who": "Check the page for your grade",
-   "cost": "Not listed",
-   "what": "Spring AAU tryouts on Martin Luther King Jr. Day.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://www.lionsbasketballma.com/",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "psbphl27",
-   "title": "Pro Skills Philadelphia tryouts",
-   "states": [
-    "PA"
-   ],
-   "place": "Yarnall Gym, Shipley School, Philadelphia area, PA",
-   "when": "January 24 and 31, 2027",
-   "starts": "2027-01-24",
-   "ends": "2027-01-31",
-   "deadline": null,
-   "who": "Boys, grades 7–8. Girls, grades 7–9",
-   "cost": "$40",
-   "what": "Spring club team tryouts and evaluations. Other grades have their own dates.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://app.proskillsbasketball.com/philadelphia",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "noexcuse27g",
-   "title": "No Excuse AAU girls’ tryouts",
-   "states": [
-    "MA"
-   ],
-   "place": "Immanuel Lutheran Church, Holden, MA",
-   "when": "February 6, 2027, 12:00–1:30 PM",
-   "starts": "2027-02-06",
-   "ends": "2027-02-06",
-   "deadline": null,
-   "who": "Girls, grades 5–8",
-   "cost": "Not listed",
-   "what": "Spring travel team tryouts near Worcester.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://noexcuseproduce.com/aau/",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "tmbl27",
@@ -241,51 +71,10 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "psbli27",
-   "title": "Pro Skills Long Island tryouts",
-   "states": [
-    "NY"
-   ],
-   "place": "Long Island, NY",
-   "when": "February 21 and 28, 2027",
-   "starts": "2027-02-21",
-   "ends": "2027-02-28",
-   "deadline": null,
-   "who": "Boys, grades 3–8",
-   "cost": "See the page",
-   "what": "Spring club team tryouts for middle school boys.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://proskillsbasketball.com/2027-aau-basketball-tryouts",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
-  },
-  {
-   "id": "njmagic27",
-   "title": "NJ Magic spring tryouts",
-   "states": [
-    "NJ"
-   ],
-   "place": "Fairleigh Dickinson University, Madison, NJ",
-   "when": "February 26, 2027",
-   "starts": "2027-02-26",
-   "ends": "2027-02-26",
-   "deadline": null,
-   "who": "Boys, grade 5 to high school. Girls, grade 3 to high school",
-   "cost": "Not listed",
-   "what": "Tryouts held on a college campus.",
-   "step": "A club team practices every week, so ask about distance and travel before you try out.",
-   "url": "https://njmagicbasketball.com/",
-   "kind": "Tryout",
-   "entry": "solo",
-   "seen": "Club coaches",
-   "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "nechamp27",
@@ -312,7 +101,10 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "zgice27",
@@ -334,7 +126,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "zgmetro27",
@@ -356,7 +152,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "zgsaco27",
@@ -378,7 +178,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "neinv27",
@@ -400,7 +204,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "wave27",
@@ -422,7 +230,11 @@
    "entry": "solo",
    "seen": "Club coaches",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "zgfinal27",
@@ -444,7 +256,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "prinb27",
@@ -466,29 +282,36 @@
    "entry": "solo",
    "seen": "Princeton’s head coach and staff",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
-   "id": "midatl27",
-   "title": "13th Annual Mid-Atlantic Showcase",
+   "id": "acadb27",
+   "title": "Boys Academic Basketball Camp",
    "states": [
-    "NJ"
+    "NY"
    ],
-   "place": "Iron Peak Sports & Events, Hillsborough Township, NJ",
-   "when": "June 19–20, 2027",
-   "starts": "2027-06-19",
-   "ends": "2027-06-20",
+   "place": "Sarah Lawrence College, Bronxville, NY",
+   "when": "June 24, 2027, 2–9 PM",
+   "starts": "2027-06-24",
+   "ends": "2027-06-24",
    "deadline": null,
-   "who": "Boys’ and girls’ teams, 9U–18U",
-   "cost": "$339 per team for 14U and younger, $399 for older teams. The page lists other prices too",
-   "what": "A Big Time Hoops team tournament with at least three games. The page does not say college coaches attend.",
-   "step": "Ask your travel coach to confirm the price before entering.",
-   "url": "https://basketball.exposureevents.com/274371/13th-annual-mid-atlantic-showcase",
-   "kind": "Tournament",
-   "entry": "team",
-   "seen": "",
+   "who": "Boys who will be sophomores, juniors or seniors, plus post-grads. This year’s 8th graders can aim for 2028",
+   "cost": "Not listed",
+   "what": "A one-day recruiting camp for strong students. The organizer says coaches from leagues such as the NESCAC, NEWMAC and UAA are confirmed.",
+   "step": "Ask which colleges are coming, and the price, before you sign up.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches from about a dozen leagues, says the organizer",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
   },
   {
    "id": "pring27",
@@ -510,7 +333,11 @@
    "entry": "solo",
    "seen": "Princeton staff and Division III coaches",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "unhg27",
@@ -532,29 +359,61 @@
    "entry": "solo",
    "seen": "",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
-   "id": "adelphi27",
-   "title": "Nike Basketball Camp at Adelphi",
+   "id": "allacadg27",
+   "title": "Girls All-Academic Camp",
    "states": [
-    "NY"
+    "MA"
    ],
-   "place": "Adelphi University, Garden City, NY",
-   "when": "Boys: June 28–July 2 or July 19–23. Boys and girls: July 26–30 or August 9–13, 2027",
+   "place": "Babson College, Wellesley, MA",
+   "when": "June 28–29, 2027",
    "starts": "2027-06-28",
-   "ends": "2027-08-13",
+   "ends": "2027-06-29",
    "deadline": null,
-   "who": "Boys and girls, ages 7–15. Two of the four weeks are boys only",
-   "cost": "$515 per week",
-   "what": "A five-day skills camp on a college campus, 9 AM to 3 PM each day.",
-   "step": "This is a day camp, so plan where you would stay. Pick one week.",
-   "url": "https://www.ussportscamps.com/basketball/nike/nike-basketball-camp-adelphi-university",
-   "kind": "College camp",
+   "who": "Girls. Grades not listed, so ask first",
+   "cost": "Not listed",
+   "what": "A two-day camp from the group that runs the boys’ academic recruiting camps.",
+   "step": "Ask about grades, price and which college coaches are coming.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
    "entry": "solo",
-   "seen": "Adelphi’s head men’s coach, who directs the camp",
+   "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "allacadb27",
+   "title": "Boys All-Academic Basketball Camp",
+   "states": [
+    "MA"
+   ],
+   "place": "Babson College, Wellesley, MA",
+   "when": "June 30–July 1, 2027",
+   "starts": "2027-06-30",
+   "ends": "2027-07-01",
+   "deadline": null,
+   "who": "Boys who will be sophomores, juniors or seniors, plus post-grads. This year’s 8th graders can aim for 2028",
+   "cost": "Not listed",
+   "what": "Two days for strong students. The organizer says Tufts, Amherst, MIT and Babson have recruited at past camps.",
+   "step": "Ask which colleges are coming in 2027, and the price, before you sign up.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
   },
   {
    "id": "prindev27",
@@ -576,7 +435,11 @@
    "entry": "solo",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "hofnat27",
@@ -598,7 +461,11 @@
    "entry": "team",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "usm27",
@@ -620,7 +487,10 @@
    "entry": "solo",
    "seen": "USM college staff",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "pringe27",
@@ -642,7 +512,11 @@
    "entry": "solo",
    "seen": "Princeton staff and Division III coaches",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "usmg27",
@@ -664,7 +538,10 @@
    "entry": "solo",
    "seen": "",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
   },
   {
    "id": "umaine27",
@@ -686,7 +563,113 @@
    "entry": "solo",
    "seen": "",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "dartb27",
+   "title": "Dartmouth boys’ elite camp",
+   "states": [
+    "NH"
+   ],
+   "place": "Leede Arena, Dartmouth College, Hanover, NH",
+   "when": "2027 dates not posted yet",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "Last listed for boys entering grades 9–12. Check the 2027 rule",
+   "cost": "Last listed at $275 per session",
+   "what": "Play in front of a Division I staff at an Ivy League school.",
+   "step": "Check the page this spring for 2027 dates.",
+   "url": "https://gogreenbasketball.com/camp1.html",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Dartmouth’s head coach and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "mainecelt27",
+   "title": "Maine Celtics tryout",
+   "states": [
+    "ME"
+   ],
+   "place": "Location not posted. The team plays in Portland, ME",
+   "when": "2027 date not posted. Other nearby teams held 2026 tryouts from mid-September to early October",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "The G League team in Portland. Steven Jamerson II came from its 2026 tryouts and made the opening night roster.",
+   "step": "Ask the team now whether its 2027 tryout is open to everyone. In college? Ask your compliance office before you sign up.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The Maine Celtics, who run the tryout",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "bluecoats27",
+   "title": "Delaware Blue Coats open tryout",
+   "states": [
+    "NJ",
+    "US"
+   ],
+   "place": "2026 sites: Glassboro, NJ and Wilmington, DE",
+   "when": "2027 dates not posted. The 2026 tryouts were September 12 and October 4",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. Men, 18 or older",
+   "cost": "In 2026, $199 per session",
+   "what": "A G League team’s own tryout. Both 2026 sessions sold out.",
+   "step": "Check in August and sign up early. Bring the medical and eligibility forms they send you.",
+   "url": "https://bluecoatstryout.leagueapps.com/events/5112485-2026-delaware-blue-coats-open-tryout-registration",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The Delaware Blue Coats, who run the tryout",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "lineets27",
+   "title": "Long Island Nets local player tryout",
+   "states": [
+    "NY"
+   ],
+   "place": "2026 site: LIU Post campus, Old Westbury, NY",
+   "when": "2027 date not posted. The 2026 tryout was September 13",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "In 2026, $250 early or $275 after September 1",
+   "what": "A G League team’s own tryout. In 2026 there were two sessions in one day.",
+   "step": "Check the page in August. You must register online first.",
+   "url": "https://longisland.gleague.nba.com/local-player-tryouts-2025",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "Brooklyn Nets and Long Island Nets coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
   },
   {
    "id": "nerr27",
@@ -711,7 +694,11 @@
    "entry": "solo",
    "seen": "New England Recruiting Report scouts",
    "status": "watch",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   },
   {
    "id": "ncaa",
@@ -733,7 +720,11 @@
    "entry": "solo",
    "seen": "",
    "status": "open",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
   }
  ]
 }
