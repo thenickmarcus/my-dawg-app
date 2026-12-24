@@ -1463,20 +1463,20 @@
    "states": [
     "US"
    ],
-   "place": "2026 tryout: Plano, TX",
-   "when": "2027 date not posted. In 2026 it was September 19 and 26",
-   "starts": null,
-   "ends": "2027-10-31",
+   "place": "Prestonwood Baptist Church, 6801 W Park Blvd, Plano, TX",
+   "when": "September 18 or October 2, 2027",
+   "starts": "2027-09-18",
+   "ends": "2027-10-02",
    "deadline": null,
    "who": "Pro. The G League form says players must be at least 18",
-   "cost": "Not posted yet",
+   "cost": "$300 for each session. Refunds are minus a $125 fee",
    "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
-   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
-   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "step": "Apply and pay on the team’s page. Ask which coaches will be there before you pay. In college? Ask your compliance office first.",
+   "url": "https://texas.gleague.nba.com/local-tryouts",
    "kind": "Pro tryout",
    "entry": "solo",
    "seen": "The team’s own coaches and staff",
-   "status": "watch",
+   "status": "open",
    "added": "2026-12-23",
    "levels": [
     "Pro"
@@ -1918,6 +1918,160 @@
    "added": "2026-12-23",
    "levels": [
     "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "jucoportal27",
+   "title": "All-American Portal Showcase",
+   "states": [
+    "US"
+   ],
+   "place": "Atlanta, GA and Kansas City. Gyms not posted yet",
+   "when": "May 14–16, 2027",
+   "starts": "2027-05-14",
+   "ends": "2027-05-16",
+   "deadline": null,
+   "who": "Unsigned seniors in the class of 2027, post-grads, returning junior college sophomores, transfers and international players",
+   "cost": "Not listed",
+   "what": "Check-in is Friday. Games are Saturday and Sunday, for players still looking for a college.",
+   "step": "Fill out the nomination form on the site. Ask the price, the refund rule and which coaches came last year before you pay.",
+   "url": "https://jucoshowcase.com/?page_id=772",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says NCAA, NAIA and junior college coaches. No schools are named",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school",
+    "College"
+   ]
+  },
+  {
+   "id": "jucoinvite27",
+   "title": "All-American JUCO Showcase Invitational",
+   "states": [
+    "US"
+   ],
+   "place": "Atlanta, GA. Gym not posted yet",
+   "when": "July 9–11, 2027",
+   "starts": "2027-07-09",
+   "ends": "2027-07-11",
+   "deadline": null,
+   "who": "Rising and returning junior college sophomores. Invite only",
+   "cost": "Not listed",
+   "what": "Check-in is Friday. Games are Saturday and Sunday.",
+   "step": "You need an invite, and anyone can nominate a player on the site. Ask the price, the refund rule and which coaches came last year before you pay.",
+   "url": "https://jucoshowcase.com/?page_id=4170",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says past events drew college coaches and NBA scouts. No names for 2027 yet",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College"
+   ]
+  },
+  {
+   "id": "europecombine27",
+   "title": "Europe Combine",
+   "states": [
+    "EU"
+   ],
+   "place": "Host city due in spring 2027. The 2026 event was in Bilbao, Spain",
+   "when": "June 2027. Exact days not posted",
+   "starts": null,
+   "ends": "2027-06-30",
+   "deadline": null,
+   "who": "Ages 17–23, chosen by video. Under 18 needs a parent’s permission",
+   "cost": "Price due in spring 2027. Pre-registration is free",
+   "what": "A combine with 5-on-5 games, training and athletic testing.",
+   "step": "Watch the page in spring for dates, place and price. Ask about flights, housing and refunds, and which scouts came last year, before you pay.",
+   "url": "https://europecombine.com/index.html",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Scouts, agents and universities can apply to attend. None are named yet",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "High school",
+    "College"
+   ]
+  },
+  {
+   "id": "tblcombine27",
+   "title": "The Basketball League Draft Combine",
+   "states": [
+    "US"
+   ],
+   "place": "The Farmers Bank Fieldhouse, 645 Fieldhouse Way, Lebanon, IN",
+   "when": "January 30–31, 2027",
+   "starts": "2027-01-30",
+   "ends": "2027-01-31",
+   "deadline": null,
+   "who": "Pro. Ages 18 and up",
+   "cost": "Not listed. No refunds",
+   "what": "A tryout for The Basketball League, a U.S. pro league with more than 35 teams.",
+   "step": "Ask the full price and which coaches and teams came last year before you pay. In college? Ask your compliance office first.",
+   "url": "https://www.eventbrite.com/e/the-basketball-league-2027-draft-combine-registration-2005580559442",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "It is the league’s own tryout. The page does not name the coaches or teams",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "upshot27",
+   "title": "UPSHOT League women’s tryouts",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet. The 2026 tryouts were in Greensboro, NC and Jacksonville, FL",
+   "when": "2027 dates not posted. In 2026 they were March 1 and March 15",
+   "starts": null,
+   "ends": "2027-04-30",
+   "deadline": null,
+   "who": "Women starting a pro career, including players who have finished college ball",
+   "cost": "Not listed",
+   "what": "Open tryouts for a women’s pro league in the United States.",
+   "step": "Watch the league’s news this winter. Ask the price and the refund rule before you sign up. In college? Ask your compliance office first.",
+   "url": "https://www.prnewswire.com/news-releases/the-upshot-league-announces-womens-professional-basketball-tryouts-302683816.html",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "In 2026 the league said its executives and coaching staffs would be there",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "hgacademic27",
+   "title": "Hoop Group Academic Elite Camp",
+   "states": [
+    "PA",
+    "MA"
+   ],
+   "place": "Not posted yet. The 2026 camps were in Haverford, PA and Milton, MA",
+   "when": "2027 dates not posted. In 2026 they were June 20–21 and August 1–2",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "High school players. The 2026 camps were for the classes of 2027 to 2030",
+   "cost": "Not listed. Without insurance, you get a credit, and only if you cancel 7 days ahead",
+   "what": "Games, film sessions and talks with college coaches, for players who want a strong academic school.",
+   "step": "Watch the page for dates. Ask the price, if it is for boys or girls, and which coaches came last year before you pay.",
+   "url": "https://www.hoopgroup.com/page/academic-elite-camp",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says coaches from high-academic colleges. No schools are named",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
     "High school"
    ]
   }
