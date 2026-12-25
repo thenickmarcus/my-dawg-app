@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "joust27",
@@ -1745,12 +1745,12 @@
     "INT"
    ],
    "place": "Carleton University, Ottawa, Canada",
-   "when": "July 2027. Exact days not posted",
+   "when": "July 2027. Exact days due in early 2027",
    "starts": "2027-07-01",
    "ends": "2027-07-31",
    "deadline": null,
    "who": "Ages 18–28",
-   "cost": "Not listed",
+   "cost": "$475 Canadian plus tax, or $725 Canadian plus tax with housing and meals. No refund rule is listed",
    "what": "Three days with European coaches and the Carleton Ravens staff.",
    "step": "Check that your passport is ready. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
    "url": "https://europrobasket.com/programs/canada-global-id-camp/",
@@ -2073,6 +2073,110 @@
    "added": "2026-12-23",
    "levels": [
     "High school"
+   ]
+  },
+  {
+   "id": "eslatl27",
+   "title": "Eurobasket Summer League, Atlanta",
+   "states": [
+    "US"
+   ],
+   "place": "Tracey Wyatt Recreation Center, College Park, GA",
+   "when": "April 10–11, 2027",
+   "starts": "2027-04-10",
+   "ends": "2027-04-11",
+   "deadline": "2027-03-10",
+   "who": "College players who are finishing, and pros. They screen players",
+   "cost": "$475 by March 10, then $575. No refunds. Hotel is extra",
+   "what": "Two days of games, with film and stats.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://www.eurobasketsummerleague.com/camp/Atlanta",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Teams are coached by international scouts, coaches or Eurobasket staff",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eslcolw27",
+   "title": "Eurobasket Summer League women’s camp, Columbus",
+   "states": [
+    "US"
+   ],
+   "place": "Columbus Africentric Early College, Columbus, OH",
+   "when": "April 2–4, 2027",
+   "starts": "2027-04-02",
+   "ends": "2027-04-04",
+   "deadline": "2026-12-31",
+   "who": "Women who are finishing college, and pros. They screen players",
+   "cost": "$250 to $525 for one to three days before January 1, then $300 to $600. No refunds. Hotel is extra",
+   "what": "Up to three days of games, with film and stats, on Women’s Final Four weekend.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://www.eurobasketsummerleague.com/camp/Columbus?women=1",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Teams are coached by international scouts, coaches or Eurobasket staff",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "provgw27",
+   "title": "Providence women’s basketball elite camp",
+   "states": [
+    "RI"
+   ],
+   "place": "Providence College, Providence, RI",
+   "when": "2027 date not posted. In 2026 it was August 1",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "The 2026 camp was for players entering grades 8–12. Check the 2027 rule",
+   "cost": "Not listed",
+   "what": "A one-day camp run by a Division I head coach.",
+   "step": "Watch the page this spring for the 2027 date. Ask the price and the refund rule before you pay.",
+   "url": "https://friars.com/news/2026/3/11/womens-basketball-erin-batth-basketball-camp-dates-released",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Providence women’s head coach Erin Batth, who runs the camp",
+   "status": "watch",
+   "added": "2026-12-25",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "epbm27",
+   "title": "EuroProBasket men’s pro program",
+   "states": [
+    "EU"
+   ],
+   "place": "Valencia, Spain",
+   "when": "January 6 to March 7, or August 8 to December 20, 2027. Stay 3 weeks or longer",
+   "starts": "2027-01-06",
+   "ends": "2027-12-20",
+   "deadline": null,
+   "who": "Men, ages 18–33",
+   "cost": "3 weeks: €1,100, or €2,100 with a hotel. Longer stays cost more. Flights, lunch, dinner and medical insurance are extra. No refund rule is listed",
+   "what": "Two practices a day, plus games on film.",
+   "step": "Check passport and visa rules early. Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://europrobasket.com/programs/euro-professional-program/",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "European coaches, general managers, agents and scouts",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
    ]
   }
  ]
