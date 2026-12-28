@@ -2229,6 +2229,134 @@
     "Middle school",
     "High school"
    ]
+  },
+  {
+   "id": "phenomamg27",
+   "title": "Phenom America Girls Nationals",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "August 5–8, 2027",
+   "starts": "2027-08-05",
+   "ends": "2027-08-08",
+   "deadline": null,
+   "who": "Girls going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Five games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The balance is due 45 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-girls-nationals/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "phenomamb127",
+   "title": "Phenom America Boys Nationals, Session 1",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "July 22–25, 2027",
+   "starts": "2027-07-22",
+   "ends": "2027-07-25",
+   "deadline": null,
+   "who": "Boys going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Six games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The page says to pay 60 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-boys-nationals-session-1/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "phenomamb227",
+   "title": "Phenom America Boys Nationals, Session 2",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "July 29–August 1, 2027",
+   "starts": "2027-07-29",
+   "ends": "2027-08-01",
+   "deadline": null,
+   "who": "Boys going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Six games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The page says to pay 60 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-boys-nationals-session-2/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "pacesetter27",
+   "title": "Pacesetter Top 100 Expo",
+   "states": [
+    "US"
+   ],
+   "place": "College of St. Benedict, St. Joseph, MN",
+   "when": "July 1, 2027. Part of the page still says 2026, so confirm the date",
+   "starts": "2027-07-01",
+   "ends": "2027-07-01",
+   "deadline": "2027-06-04",
+   "who": "Top boys and girls from Minnesota in each class. First 80 boys and 80 girls",
+   "cost": "Not listed",
+   "what": "A one-day showcase of games for Minnesota players.",
+   "step": "Invites go to head coaches in late March. Ask the organizer if players from other states can enter before you make plans.",
+   "url": "https://www.pacesettersports.net/top-100-expos/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited. Minnesota Basketball News staff evaluate players.",
+   "status": "watch",
+   "added": "2026-12-28",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "getbuckets27",
+   "title": "Get Buckets individual recruiting events",
+   "states": [
+    "US"
+   ],
+   "place": "Florida. Towns not listed",
+   "when": "Three events in 2027. Dates not posted",
+   "starts": null,
+   "ends": "2027-12-31",
+   "deadline": null,
+   "who": "Individual players. Grades are not listed, so ask first",
+   "cost": "$95, or $145 if you sign up the week of the event. No refund rule is listed",
+   "what": "Games for players who sign up on their own.",
+   "step": "Sign-up closes two weeks before each event. Before you pay, ask for the date, the refund rule and which coaches came last year.",
+   "url": "https://www.getbucketsshowcase.com/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says college coaches attend, with 10 or more colleges at each event.",
+   "status": "watch",
+   "added": "2026-12-28",
+   "levels": [
+    "High school"
+   ]
   }
  ]
 }
