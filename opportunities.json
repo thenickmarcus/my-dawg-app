@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "joust27",
@@ -2177,6 +2177,57 @@
    "levels": [
     "College",
     "Pro"
+   ]
+  },
+  {
+   "id": "phenomms27",
+   "title": "Phenom Hoops Middle School Elite Camp",
+   "states": [
+    "US"
+   ],
+   "place": "Rise Indoor Sports, Bermuda Run, NC",
+   "when": "January 23, 2027",
+   "starts": "2027-01-23",
+   "ends": "2027-01-23",
+   "deadline": null,
+   "who": "Boys in grades 5–8 (classes of 2031 to 2034)",
+   "cost": "$165. No refund rule is listed",
+   "what": "A one-day camp where you play in front of a scouting service. Players get an evaluation.",
+   "step": "Space is limited. Before you pay, ask about refunds and which scouts and coaches came last year.",
+   "url": "https://www.phenomhoopreport.com/phenom-middle-school-elite-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The Phenom Hoops scouting staff. The page does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "phenomexp27",
+   "title": "Phenom Hoops Exposure Camp",
+   "states": [
+    "US"
+   ],
+   "place": "Rise Indoor Sports, Bermuda Run, NC",
+   "when": "September 19, 2027",
+   "starts": "2027-09-19",
+   "ends": "2027-09-19",
+   "deadline": null,
+   "who": "Boys, ages 13U to 17U",
+   "cost": "$165. No refund rule is listed",
+   "what": "A one-day camp run by a scouting service. It has published player evaluations from past camps.",
+   "step": "Watch the calendar for sign-up. Before you pay, ask about refunds and which scouts and coaches came last year.",
+   "url": "https://www.phenomhoopreport.com/phenom-hoops-2027-calendar/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Phenom Hoops, which writes player evaluations. The calendar does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
    ]
   }
  ]
