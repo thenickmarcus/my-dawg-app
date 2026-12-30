@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "joust27",
@@ -1614,13 +1614,13 @@
    "states": [
     "US"
    ],
-   "place": "Memphis, TN",
-   "when": "March 26–27, 2027",
+   "place": "995 Early Maxwell Blvd, Memphis, TN",
+   "when": "March 26–27, 2027, 9 AM–3 PM",
    "starts": "2027-03-26",
    "ends": "2027-03-27",
    "deadline": null,
    "who": "Women who have finished their college eligibility. 64 players",
-   "cost": "Not listed. Sign-up is not open yet",
+   "cost": "Not listed. The page says to register, but also says tickets are not on sale",
    "what": "Eight teams, two days, and every game is filmed.",
    "step": "Watch the page for sign-up. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
    "url": "https://www.elitesportsempower.com/event-details/the-contract-womens-pro-camp-march-26-27-2027-memphis-tn",
@@ -1770,20 +1770,20 @@
    "states": [
     "US"
    ],
-   "place": "City not posted",
-   "when": "October 1–2, 2027",
-   "starts": "2027-10-01",
+   "place": "Winston-Salem, NC. Gym not posted yet",
+   "when": "Fall 2027. The page shows both September 10–11 and October 1–2, so confirm the date",
+   "starts": "2027-09-10",
    "ends": "2027-10-02",
    "deadline": null,
    "who": "Pro prospects. You apply with film",
-   "cost": "Not listed",
+   "cost": "A $150 deposit is mentioned. The full price and refund rule are not listed",
    "what": "The fall version of the Las Vegas combine.",
    "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract.",
    "url": "https://euro-grades.com/east-coast-combine/",
    "kind": "Showcase",
    "entry": "solo",
    "seen": "Overseas scouts, coaches, agents and general managers",
-   "status": "open",
+   "status": "watch",
    "added": "2026-12-23",
    "levels": [
     "College",
@@ -2355,6 +2355,108 @@
    "status": "watch",
    "added": "2026-12-28",
    "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "ubacombine27",
+   "title": "UBA Combine",
+   "states": [
+    "US"
+   ],
+   "place": "Clayton State University, Morrow, GA",
+   "when": "May 1, 2027, 3 PM",
+   "starts": "2027-05-01",
+   "ends": "2027-05-01",
+   "deadline": null,
+   "who": "Former college players, pros and players looking for a first pro chance. No ages are listed, and the page does not say if it is for men or women",
+   "cost": "$100. No refund rule is listed",
+   "what": "A one-day combine run by the Universal Basketball Association, a U.S. pro league.",
+   "step": "Contact the league to sign up. Ask which coaches, teams and scouts came last year before you pay. In college? Ask your compliance office first.",
+   "url": "https://www.ubanow.com/uba-combine-2k27",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "It is the league’s own combine. The page does not name any coaches, teams or scouts",
+   "status": "open",
+   "added": "2026-12-30",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "phuketla27",
+   "title": "Phuket Panthers tryout, Los Angeles",
+   "states": [
+    "US"
+   ],
+   "place": "CrossCourt DTLA, 333 N Mission Rd, Los Angeles, CA",
+   "when": "February 27, 2027, 2–4 PM",
+   "starts": "2027-02-27",
+   "ends": "2027-02-27",
+   "deadline": "2027-02-20",
+   "who": "Pro. Ages 18–35. The page does not say if women can enter, but the club plays in a men’s league",
+   "cost": "The site’s standard tryout price is $299. Confirm the price for this date. No refund rule is listed",
+   "what": "A tryout in the U.S. for a club in the TEBA League, a pro league in Thailand. The page says no spot is guaranteed.",
+   "step": "Bring an ID or passport. Ask about refunds, travel, housing and visas, and which coaches will be there, before you pay. In college? Ask your compliance office first.",
+   "url": "https://www.tebaleague.com/tryout-calendar/",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "Coaches evaluate players, and club staff contact the ones they pick. No names are listed",
+   "status": "open",
+   "added": "2026-12-30",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "mtnwest27",
+   "title": "Mountain West College Basketball Showcase",
+   "states": [
+    "US"
+   ],
+   "place": "Westminster University, Salt Lake City, UT",
+   "when": "Spring 2027. Date not posted. It is usually in March or April",
+   "starts": null,
+   "ends": "2027-05-31",
+   "deadline": null,
+   "who": "Unsigned seniors, post-grad and gap-year players, returned missionaries and rising juniors. The page does not say if it is for boys, girls or both",
+   "cost": "Not listed. No refund rule is listed",
+   "what": "A showcase for players who still need a college team.",
+   "step": "Watch the page for the date. Ask the price, the refund rule and which college coaches came last year before you pay.",
+   "url": "https://utahtop50.com/events/regional-college-showcase",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer expects college coaches from the Mountain West. No schools are confirmed",
+   "status": "watch",
+   "added": "2026-12-30",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "combineac27",
+   "title": "Combine Academy summer basketball camp",
+   "states": [
+    "US"
+   ],
+   "place": "Combine Academy, 270 Car Farm Road, Lincolnton, NC",
+   "when": "June 14–July 26, 2027. Stay 1, 2, 4 or 6 weeks",
+   "starts": "2027-06-14",
+   "ends": "2027-07-26",
+   "deadline": "2026-12-31",
+   "who": "Boys ages 14–19, in middle school, high school or one year after graduation",
+   "cost": "$1,500 for 1 week, up to $6,250 for 6 weeks. By December 31, 2026 it is $1,200 to $5,000. No refunds. You may get a credit if you cancel before camp starts",
+   "what": "A summer camp held at the academy. Games are filmed and put online.",
+   "step": "The December 31 date is only for the lower price. Ask which college coaches watched last year, and talk with a parent, before you pay.",
+   "url": "https://combineacademy.com/basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page mentions ties to college coaches, but does not say any will be there",
+   "status": "open",
+   "added": "2026-12-30",
+   "levels": [
+    "Middle school",
     "High school"
    ]
   }
