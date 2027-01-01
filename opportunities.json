@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "joust27",
@@ -2455,6 +2455,188 @@
    "seen": "The page mentions ties to college coaches, but does not say any will be there",
    "status": "open",
    "added": "2026-12-30",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "eetlon27",
+   "title": "Elite Euro Talent London Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Harris Lowe Academy, Willesden, London, England",
+   "when": "April 7–8, 2027. Older boys play April 7. Younger boys and girls play April 8",
+   "starts": "2027-04-07",
+   "ends": "2027-04-08",
+   "deadline": null,
+   "who": "April 7: boys born 2009–2011. April 8: boys born 2012–2014, and girls of any age. 24 players per session",
+   "cost": "£49 for the first 10 players. The later price is not listed. No refund rule is listed",
+   "what": "A showcase with an on-court evaluation and a daily talk about recruiting. This is its fifth year.",
+   "step": "A parent has to plan this trip. Flights, housing, rides and meals are not in the fee. Check passport and entry rules. Ask which scouts came last year before you pay.",
+   "url": "https://eliteurotalent.com/2027-uk-showcase",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Scouts from North America and Europe. Fort Erie International Academy is listed as scouting live",
+   "status": "open",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "eetsud27",
+   "title": "Elite Euro Talent Southern Italy Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Palazzetto Raffaele De Francesco, Mesagne, Puglia, Italy. The page says the gym is still to be confirmed",
+   "when": "July 5–8, 2027. The page says the dates are still to be confirmed",
+   "starts": "2027-07-05",
+   "ends": "2027-07-08",
+   "deadline": null,
+   "who": "Boys and girls born 2009–2014. 25 players. The page does not say if players from outside Italy can enter",
+   "cost": "€390, with lunches. Hotel is not included. No refund rule is listed",
+   "what": "Four days of training, with talks about playing and studying in Italy and the U.S.",
+   "step": "A parent has to plan this trip. Ask if American players can enter, if the dates are final, and which clubs came last year, before you pay or book flights. Check your passport. The page is in Italian.",
+   "url": "https://eliteurotalent.com/2027-showcase-sud",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Elite Euro Talent’s own coaches, who evaluate players. The page does not say which clubs will send scouts",
+   "status": "watch",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "eettal27",
+   "title": "Elite Euro Talent Tallinn Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Tallinn, Estonia. We could not confirm the gym",
+   "when": "2027. We could not open the page to confirm the date",
+   "starts": null,
+   "ends": "2027-12-31",
+   "deadline": null,
+   "who": "We could not confirm the ages, or if it is for boys, girls or both. The organizer’s other 2027 showcases are for school-age players",
+   "cost": "Not listed. We could not confirm the price or the refund rule",
+   "what": "The Tallinn stop of the organizer’s 2027 showcases in Europe.",
+   "step": "Open the page with a parent to check the date, ages and price. Ask which scouts came last year before you pay. Ask about flights, housing and passport rules.",
+   "url": "https://eliteurotalent.com/2027-tallinn-showcase",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Not confirmed. Ask the organizer which scouts and clubs will be there",
+   "status": "watch",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "eetosl27",
+   "title": "Elite Euro Talent Oslo Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Oslo, Norway. We could not confirm the gym",
+   "when": "2027. We could not open the page to confirm the date",
+   "starts": null,
+   "ends": "2027-12-31",
+   "deadline": null,
+   "who": "We could not confirm the ages, or if it is for boys, girls or both. The organizer’s other 2027 showcases are for school-age players",
+   "cost": "Not listed. We could not confirm the price or the refund rule",
+   "what": "The Oslo stop of the organizer’s 2027 showcases in Europe.",
+   "step": "Open the page with a parent to check the date, ages and price. Ask which scouts came last year before you pay. Ask about flights, housing and passport rules.",
+   "url": "https://eliteurotalent.com/2027-oslo-showcase",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Not confirmed. Ask the organizer which scouts and clubs will be there",
+   "status": "watch",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "ricm27",
+   "title": "Rhode Island College men’s basketball prospect camp",
+   "states": [
+    "RI"
+   ],
+   "place": "RIC Recreation Center, Providence, RI",
+   "when": "2027 date not posted. In 2026 it was Labor Day, September 7",
+   "starts": null,
+   "ends": "2027-09-30",
+   "deadline": null,
+   "who": "The 2026 camp was for high school players. Check the 2027 rule",
+   "cost": "In 2026 it was $100, or $75 if you paid by August 1. No refund rule is listed",
+   "what": "A one-day prospect camp at a Rhode Island college.",
+   "step": "Check the RIC athletics site in June for the 2027 date. Ask the refund rule and which coaches will be there before you pay.",
+   "url": "https://goanchormen.com/news/2026/6/22/mens-basketball-prospect-camp-set-for-sept-7.aspx",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "It is RIC’s own camp, and head coach Sam Ferry was the 2026 contact. The page does not name the coaches who will be there",
+   "status": "watch",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "ricw27",
+   "title": "Rhode Island College women’s basketball prospect camp",
+   "states": [
+    "RI"
+   ],
+   "place": "RIC Recreation Center, Providence, RI",
+   "when": "2027 date not posted. Past camps were in late August",
+   "starts": null,
+   "ends": "2027-09-30",
+   "deadline": null,
+   "who": "The 2025 camp was for girls entering grades 9–12. Check the 2027 rule",
+   "cost": "Not listed. No refund rule is listed",
+   "what": "A one-day prospect camp. Campus tours were offered in 2025.",
+   "step": "The link goes to the 2025 notice. Check the RIC athletics site in June for the 2027 date. Ask the price and the refund rule before you pay.",
+   "url": "https://goanchormen.com/news/2025/6/5/womens-basketball-prospect-camp-set-for-sunday-august-24.aspx",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "It is RIC’s own camp. The 2025 notice names head coach Jenna Cosgrove. Ask who will be there in 2027",
+   "status": "watch",
+   "added": "2027-01-01",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "salvem27",
+   "title": "Salve Regina men’s basketball prospect clinic",
+   "states": [
+    "RI"
+   ],
+   "place": "Rodgers Recreation Center, Salve Regina University, Newport, RI",
+   "when": "2027 date not posted. In 2026 it was August 15",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "The 2026 clinic was for players who had finished grades 8–12. Check the 2027 rule",
+   "cost": "Not listed. No refund rule is listed",
+   "what": "A three-hour clinic with teaching from the college’s staff.",
+   "step": "Check the Salve Regina events page in the spring for the 2027 date. Ask the price and the refund rule before you pay.",
+   "url": "https://events.salve.edu/event/mens-basketball-prospect-clinic-1958",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Salve Regina’s head coach and staff ran the 2026 clinic",
+   "status": "watch",
+   "added": "2027-01-01",
    "levels": [
     "Middle school",
     "High school"
